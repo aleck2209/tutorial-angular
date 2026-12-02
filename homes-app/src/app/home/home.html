@@ -1,0 +1,5 @@
+<section class="results">
+    @for(housing of housingInfo; track housing.id) {
+        <app-housing-location [housingLocation]="housing"/>
+    }
+</section>
